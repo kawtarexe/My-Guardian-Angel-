@@ -6,7 +6,7 @@
 
 Guardian Angel is a visual novel about an ordinary kid, their family, and the little moments of everyday life. The story begins in a quiet house at night while the kid's parents are busy with their own things.
 
-This is my first time making a visual novel, so I'm still learning as I go!
+This is my first time making a visual novel, so I'm still learning as I go
 
 ## ୨୧ Screenshots
 
@@ -29,10 +29,22 @@ I learned how to create characters, add backgrounds, write dialogue, position sp
 
 ## ♡ What was difficult?
 
-Fixing errors was probably the most frustrating part. I also struggled with positioning characters correctly and making sure everything worked as expected. Sometimes even a small mistake could stop the game from running, so I had to test things a lot.
+Fixing errors was probably the most frustrating part. I also struggled with positioning characters correctly and making sure everything worked as expected. Sometimes even a small mistake could stop the game from running, so I had to test things a lot lol
 
-I'm still learning, but I'm happy I got to make something of my own!
+## ♡ Did I use AI?
 
----
+no only hemping me with correcting few words since english not my first langauge but in drawing or idea or anything it was all by me
 
-*made with love, Ren'Py, and a little bit of confusion ♡*
+## ♡ How to download the game?
+
+you can download the game here from that link in itch.io https://kawtarmeowmeow.itch.io/my-guardian-angel
+by clicking the download button or just play it in browser directly
+but if you want to download it after u do you have to click the game which called "my_guardian_angel.exe"
+and here how its gonna show up
+
+<img width="605" height="160" alt="zz" src="https://github.com/user-attachments/assets/f910640e-65cc-455f-8ff7-066226504191" />
+
+and tadaaa you have the game ready to play it :3
+
+
+of confusion ♡*
