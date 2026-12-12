@@ -10,6 +10,8 @@ This is my first time making a visual novel, so I'm still learning as I go!
 
 ## ୨୧ Screenshots
 
+<img width="602" height="332" alt="scecec" src="https://github.com/user-attachments/assets/bcf25953-3f27-44de-9603-6236f431f0ba" />
+<img width="546" height="320" alt="eadazedaz" src="https://github.com/user-attachments/assets/9aff416a-3bd0-4b75-803a-1baf35efcf4e" />
 
 
 ## ♡ How I made it
