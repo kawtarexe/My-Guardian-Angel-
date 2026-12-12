@@ -47,4 +47,4 @@ and here how its gonna show up
 and tadaaa you have the game ready to play it :3
 
 
-of confusion ♡*
+ ♡*
